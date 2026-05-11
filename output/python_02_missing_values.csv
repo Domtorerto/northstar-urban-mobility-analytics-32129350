@@ -1,0 +1,11 @@
+file_name,column,missing_count,missing_pct
+customers.csv,loyalty_score,20,3.1
+customers.csv,preferred_channel,13,2.0
+orders.csv,booking_channel,25,2.0
+deliveries.csv,delivery_completed_at,19,2.0
+deliveries.csv,customer_rating_post_delivery,14,1.5
+complaints.csv,compensation_amount,16,5.0
+incidents.csv,resolved_hours,17,6.1
+app_events.csv,order_id,144,22.5
+drivers.csv,training_score,7,4.1
+vehicles.csv,battery_health_pct,4,3.3

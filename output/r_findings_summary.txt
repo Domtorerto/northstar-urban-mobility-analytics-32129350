@@ -1,0 +1,6 @@
+NorthStar R and SQL analysis findings
+1. SQL in R is used for service, hub, and complaint analysis.
+2. Passenger, Parcel, and Retail are the largest service categories.
+3. Hub-level SQL results show that reliability varies by hub.
+4. Complaint rates vary by pickup zone.
+5. Incident analysis supports the need for integrated operational exception tracking.

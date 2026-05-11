@@ -1,0 +1,11 @@
+collection,document_count
+customers,650
+orders,1250
+deliveries,950
+complaints,320
+incidents,280
+app_events,640
+drivers,170
+vehicles,120
+hubs,8
+customer_cases,650

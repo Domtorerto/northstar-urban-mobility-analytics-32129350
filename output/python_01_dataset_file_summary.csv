@@ -1,0 +1,10 @@
+file_name,rows,columns
+customers.csv,650,9
+orders.csv,1250,11
+deliveries.csv,950,13
+complaints.csv,320,10
+incidents.csv,280,7
+app_events.csv,640,10
+drivers.csv,170,8
+vehicles.csv,120,8
+hubs.csv,8,5

@@ -1,0 +1,12 @@
+collection,index_field,reason
+orders,order_id,Fast direct order lookup and joins
+orders,customer_id,Customer order history lookup
+deliveries,hub_id,Hub performance queries
+deliveries,delivery_status,Status filtering and reliability reporting
+deliveries,vehicle_id,Vehicle performance and maintenance analysis
+complaints,order_id,Join complaints to orders
+complaints,customer_id,Customer complaint history
+incidents,delivery_id,Join incidents to deliveries
+app_events,customer_id,Customer platform activity lookup
+app_events,order_id,Order-level app event lookup
+app_events,event_type + event_timestamp,Event stream filtering by type and time

@@ -1,0 +1,11 @@
+KPI,Value
+Orders,1250
+Deliveries,950
+Orders without delivery record,300
+On-time delivery rate among deliveries,64.8%
+Delayed delivery rate among deliveries,21.3%
+Failed delivery rate among deliveries,13.9%
+Calculated late rate among completed deliveries,46.7%
+Complaint order rate,22.8%
+Incident delivery rate,26.1%
+App event success rate,94.1%

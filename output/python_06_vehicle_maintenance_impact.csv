@@ -1,0 +1,4 @@
+maintenance_status,deliveries,failed_rate,not_ontime_rate,complaint_rate,incident_rate,avg_rating
+InRepair,254,30.3,50.8,25.6,27.6,3.63
+Scheduled,154,6.5,30.5,22.7,26.0,3.93
+Active,542,8.3,29.2,20.1,25.5,3.95

@@ -1,0 +1,7 @@
+NorthStar Python analysis findings
+1. 300 of 1,250 orders have no delivery record, which indicates an operational data integration gap.
+2. Only 64.8% of deliveries are OnTime; 21.3% are Delayed and 13.9% are Failed.
+3. Zone values are inconsistent and must be standardised before analysis.
+4. H05, H06, and H08 show the highest not-on-time delivery rates.
+5. Vehicles marked InRepair perform worse than Active vehicles.
+6. Chat escalation and payment retry app events are weak areas in the platform data.

@@ -1,0 +1,6 @@
+NorthStar MongoDB development summary
+Mode: Live MongoDB Atlas connection
+Collections loaded: customers, orders, deliveries, complaints, incidents, app_events, drivers, vehicles, hubs, customer_cases.
+CRUD demonstrated: insert_one, find, update_one, delete_one.
+Aggregations demonstrated: delivery status counts and complaint type counts.
+NoSQL design: customer_cases embeds customer profile, orders, complaints, app events, and summary counts.

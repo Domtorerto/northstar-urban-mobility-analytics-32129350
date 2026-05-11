@@ -1,0 +1,5 @@
+NorthStar query optimisation summary
+Mode: Live MongoDB Atlas connection
+Before index winning plan: {'isCached': False, 'stage': 'COLLSCAN', 'filter': {'customer_id': {'$eq': 'C0001'}}, 'direction': 'forward'}
+After index winning plan: {'isCached': False, 'stage': 'FETCH', 'inputStage': {'stage': 'IXSCAN', 'keyPattern': {'customer_id': 1}, 'indexName': 'customer_id_1', 'isMultiKey': False, 'multiKeyPaths': {'customer_id': []}, 'isUnique': False, 'isSparse': False, 'isPartial': False, 'indexVersion': 2, 'direction': 'forward', 'indexBounds': {'customer_id': ['["C0001", "C0001"]']}}}
+Indexes target customer lookup, order lookup, hub/status reporting, incident joins, and app event filtering.

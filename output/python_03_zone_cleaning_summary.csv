@@ -1,0 +1,6 @@
+table,column,raw_unique_values,clean_unique_values
+orders,pickup_zone,16,7
+orders,dropoff_zone,16,7
+customers,home_zone,16,7
+vehicles,assigned_zone,16,7
+app_events,zone_context,16,7

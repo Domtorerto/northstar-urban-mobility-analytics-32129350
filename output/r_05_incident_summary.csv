@@ -1,0 +1,9 @@
+"incident_type","incidents","high_or_critical_pct","avg_resolved_hours"
+"ProofMissing",46,39.1,10.77
+"CustomerNoShow",44,36.4,13.89
+"RouteDeviation",43,37.2,13.73
+"VehicleFault",37,35.1,9.15
+"BatteryAlert",36,27.8,11.71
+"AppSyncError",31,22.6,12.66
+"TemperatureIssue",29,34.5,12.92
+"SafetyNearMiss",14,35.7,9.67
